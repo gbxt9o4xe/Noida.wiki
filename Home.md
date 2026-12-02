@@ -1,2 +1,1 @@
 Welcome to the Noida wiki!
-https://urldefense.com/v3/__https://claude.ai/magic-link*c23b9622f8e099f2cddc213ed90d8352:YnVkaW1hbi5zYW5qYXlhQGlkZW1pYS5jb20=__;Iw!!FZtbJVnXfw!zqgFqdwRlBcC4cL_dxV7JXhYsQRIlDTihgrEiHzLx5UbvLPQly0WR0F1WHBFcnBr53GormjwajztHIe9lLy3vsOlmvK0G71LmtLmgw$
